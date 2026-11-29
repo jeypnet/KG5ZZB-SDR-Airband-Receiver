@@ -1,20 +1,20 @@
 <div align="center">
 
-# ✈ KG5ZZB SDR Airband Receiver
+# ✈ RAQIA SDR Airband Scanner
 
 **Hear pilots and air traffic control, see the planes around you on a map and read the messages they send,**<br>
 **with an inexpensive RTL-SDR USB dongle.** Everything from your own antenna, offline.
 
 <br>
 
-[![Download Airband Receiver 1.0 for Windows](https://img.shields.io/badge/⬇_Download-Airband_Receiver_1.0_·_Windows-0369A1?style=for-the-badge)](https://kg5zzb.jeyp.net/download?os=windows)
-[![macOS](https://img.shields.io/badge/⬇_macOS-Apple_silicon_·_Intel-333?style=for-the-badge&logo=apple)](https://kg5zzb.jeyp.net/download)
-[![Linux](https://img.shields.io/badge/⬇_Linux-64--bit-333?style=for-the-badge&logo=linux&logoColor=white)](https://kg5zzb.jeyp.net/download)
+[![Download RAQIA SDR Airband Scanner for Windows](https://img.shields.io/badge/⬇_Download-Latest_version_·_Windows-0369A1?style=for-the-badge)](https://raqia.jeyp.net/download?os=windows)
+[![macOS](https://img.shields.io/badge/⬇_macOS-Apple_silicon_·_Intel-333?style=for-the-badge&logo=apple)](https://raqia.jeyp.net/download)
+[![Linux](https://img.shields.io/badge/⬇_Linux-64--bit-333?style=for-the-badge&logo=linux&logoColor=white)](https://raqia.jeyp.net/download)
 <br><br>
 
-<a href="https://kg5zzb.jeyp.net/updates?from=github"><img src="docs/images/email-updates-signup.png" alt="Get new versions by email: sign up free" width="100%"></a>
+<a href="https://raqia.jeyp.net/updates?from=github"><img src="docs/images/email-updates-signup.png" alt="Get new versions by email: sign up free" width="100%"></a>
 
-[![Support](https://img.shields.io/badge/💬_Report_a_problem-555?style=for-the-badge)](https://kg5zzb.jeyp.net/support) [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jeypnet/)
+[![Support](https://img.shields.io/badge/💬_Report_a_problem-555?style=for-the-badge)](https://raqia.jeyp.net/support) [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jeypnet/)
 <br>
 **Free download** · Windows · macOS · Linux · English · Español · 中文 · 日本語 · no install · [release notes](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases/tag/airband-v1.0.9)
 
@@ -22,7 +22,7 @@
 
 </div>
 
-[![KG5ZZB SDR Airband Receiver 1.0](docs/images/airband-v1-hero-free.png)](docs/images/airband-v1-hero-free.png)
+[![RAQIA SDR Airband Scanner](docs/images/airband-v1-hero-free.png)](docs/images/airband-v1-hero-free.png)
 
 | 🎧 **LISTEN** | ✈ **MAP** | ✉ **MESSAGES** |
 |:---:|:---:|:---:|
@@ -44,7 +44,7 @@
 | 🍎 **macOS** 12+, Intel | **1.0.9** · free | **[KG5ZZB-SDR-Airband-Receiver-1.0.9-macos-x64.zip](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases/download/airband-v1.0.9/KG5ZZB-SDR-Airband-Receiver-1.0.9-macos-x64.zip)** |
 | 🐧 **Linux** 64-bit, with a desktop | **1.0.9** · free | **[KG5ZZB-SDR-Airband-Receiver-1.0.9-linux-x64.tar.gz](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases/download/airband-v1.0.9/KG5ZZB-SDR-Airband-Receiver-1.0.9-linux-x64.tar.gz)** |
 
-- **Windows:** unzip the whole folder and run `KG5ZZB-SDR-Airband-Receiver.exe`. A brand-new dongle: press **🔧 Set up dongle** once. If Windows says "Windows protected your PC", click **More info → Run anyway**.
+- **Windows:** unzip the whole folder and run `RAQIA-SDR-Airband-Scanner.exe`. A brand-new dongle: press **🔧 Set up dongle** once. If Windows says "Windows protected your PC", click **More info → Run anyway**.
 - **Mac:** move the app to Applications and open it. The app is signed and notarized by Apple; macOS asks once to confirm it was downloaded from the internet: click **Open**.
 - **Linux:** copy the included udev rule once so your user can open the dongle; steps in `README-LINUX.txt` inside the archive.
 - **🌐 Languages:** English, Español, 中文 and 日本語 (automatic, or the 🌐 button).
@@ -52,7 +52,7 @@
 
 All versions: [Releases](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases).
 
-[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://kg5zzb.jeyp.net/updates?from=github)
+[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqia.jeyp.net/updates?from=github)
 
 ## 📻 Compatible receivers
 
@@ -67,10 +67,10 @@ All versions: [Releases](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases).
 **Antennas:** a simple dipole or whip for the airband (118–137 MHz) and a 1090 MHz antenna for planes. With two receivers, give each one its own antenna; the app finds which is which.
 
 ## 📬 Stay in the loop
-New versions and new KG5ZZB radio apps go out by email first.
+New versions and new RAQIA radio apps go out by email first.
 
-[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://kg5zzb.jeyp.net/updates?from=github)
+[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqia.jeyp.net/updates?from=github)
 
 Older version 0.6.2 stays available here under [Releases](../../releases) for old links.
 
-All rights reserved © 2026 KG5ZZB ([LICENSE](LICENSE)). Third-party components: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Support the project on [Ko-fi](https://ko-fi.com/kg5zzb).
+All rights reserved © 2026 RAQIA ([LICENSE](LICENSE)). Third-party components: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Support the project on [Ko-fi](https://ko-fi.com/kg5zzb).
