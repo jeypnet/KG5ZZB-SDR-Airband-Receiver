@@ -7,14 +7,14 @@
 
 <br>
 
-[![Download RAQIA SDR Airband Scanner for Windows](https://img.shields.io/badge/⬇_Download-Latest_version_·_Windows-0369A1?style=for-the-badge)](https://raqia.jeyp.net/download?os=windows)
-[![macOS](https://img.shields.io/badge/⬇_macOS-Apple_silicon_·_Intel-333?style=for-the-badge&logo=apple)](https://raqia.jeyp.net/download)
-[![Linux](https://img.shields.io/badge/⬇_Linux-64--bit-333?style=for-the-badge&logo=linux&logoColor=white)](https://raqia.jeyp.net/download)
+[![Download RAQIA SDR Airband Scanner for Windows](https://img.shields.io/badge/⬇_Download-Latest_version_·_Windows-0369A1?style=for-the-badge)](https://raqiasdr.com/download?os=windows)
+[![macOS](https://img.shields.io/badge/⬇_macOS-Apple_silicon_·_Intel-333?style=for-the-badge&logo=apple)](https://raqiasdr.com/download)
+[![Linux](https://img.shields.io/badge/⬇_Linux-64--bit-333?style=for-the-badge&logo=linux&logoColor=white)](https://raqiasdr.com/download)
 <br><br>
 
-<a href="https://raqia.jeyp.net/updates?from=github"><img src="docs/images/email-updates-signup.png" alt="Get new versions by email: sign up free" width="100%"></a>
+<a href="https://raqiasdr.com/updates?from=github"><img src="docs/images/email-updates-signup.png" alt="Get new versions by email: sign up free" width="100%"></a>
 
-[![Support](https://img.shields.io/badge/💬_Report_a_problem-555?style=for-the-badge)](https://raqia.jeyp.net/support) [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jeypnet/)
+[![Support](https://img.shields.io/badge/💬_Report_a_problem-555?style=for-the-badge)](https://raqiasdr.com/support) [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jeypnet/)
 <br>
 **Free download** · Windows · macOS · Linux · English · Español · 中文 · 日本語 · no install · [release notes](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases/tag/airband-v1.0.9)
 
@@ -52,7 +52,7 @@
 
 All versions: [Releases](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases).
 
-[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqia.jeyp.net/updates?from=github)
+[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqiasdr.com/updates?from=github)
 
 ## 📻 Compatible receivers
 
@@ -69,7 +69,7 @@ All versions: [Releases](https://github.com/jeypnet/KG5ZZB-Radio-Apps/releases).
 ## 📬 Stay in the loop
 New versions and new RAQIA radio apps go out by email first.
 
-[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqia.jeyp.net/updates?from=github)
+[![Get new versions by email: sign up free](docs/images/email-updates-signup.png)](https://raqiasdr.com/updates?from=github)
 
 Older version 0.6.2 stays available here under [Releases](../../releases) for old links.
 
